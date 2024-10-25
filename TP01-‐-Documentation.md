@@ -3,6 +3,10 @@ ALEX Laroy
 
 YASSA Wasiq
 
+# Date de Rédaction
+
+24/10/2024
+
 # Introduction
 Dans le cadre de ce laboratoire, j'ai découvert et manipulé Proxmox Virtual Environment, un hyperviseur "bare metal" avec une interface graphique tournant sur Debian. Mon objectif était de construire une infrastructure virtuelle complète.
 
