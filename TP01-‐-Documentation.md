@@ -26,8 +26,8 @@ Nous formons le groupe 21, composé de Alex Laroy et Yassa Wasiq.
 - Le FQDN est hyp-stu-211.ephec.lab 
 
 ## Post-installation
-- J'ai effectué une connexion RDP sur 193.190.65.82:33892
-- J'ai accédé à l'interface Web de Proxmox via https://172.16.0.21:8006.
+- J'ai effectué une connexion en remote via windows remote sur 193.190.65.82:33892
+- J'ai accédé à l'interface Web de Proxmox via https://172.16.0.21:8006 via le navigateur de la machine virtuelle.
 
 # Ma Configuration Initiale
 - J'ai sélectionné mon hyperviseur hyp-stu-211
