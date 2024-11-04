@@ -94,6 +94,6 @@ Nous avons vérifié la connectivité entre les machines du cluster en utilisant
 
 
 
-9. Conclusion
+# 9. Conclusion
 Ce laboratoire a permis de mettre en place un cluster sous Proxmox, associé à un SAN, afin d'assurer la redondance et la haute disponibilité. Grâce à cette configuration, les ressources de stockage et de calcul peuvent être partagées et migrées facilement, garantissant ainsi une tolérance aux pannes et une gestion optimale des charges.
 
