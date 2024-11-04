@@ -1,3 +1,6 @@
+# Auteurs
+Alex LAROY, Yassa WASIQ
+
 # 1. Introduction
 Dans ce laboratoire, nous avons configuré un cluster de deux nœuds sous Proxmox avec un SAN pour permettre une haute disponibilité et une gestion centralisée des ressources virtuelles. Ce document explique les étapes de configuration du réseau, de la création du cluster, et de la configuration du SAN, accompagnées de validations.
 
