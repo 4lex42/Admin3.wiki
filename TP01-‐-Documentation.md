@@ -34,7 +34,7 @@ Nous formons le groupe 21, composé de Alex Laroy et Yassa Wasiq.
 - J'ai accédé à l'interface Web de Proxmox via https://172.16.0.21:8006 via le navigateur de la machine virtuelle.
 
 # Ma Configuration Initiale
-- J'ai sélectionné mon hyperviseur hyp-stu-211
+- J'ai sélectionné mon hyperviseur hyp-stu-211 et m'y suis connecté par le bureau à distance à l’adresse ip 193.190.65.82:33892
 ![Capture_decran_2024-10-24_111138](https://github.com/user-attachments/assets/3f05c826-d1d0-4229-9c4d-6f4d898c5c22)
 - J'ai créé 2 linux Bridges en gardant leur paramètre par défaut.
 - J'ai créé un volume ZFS en RAID 1 (mirror) avec les deux disques qui étaient disponibles.
