@@ -40,5 +40,5 @@ Après avoir configuré le dossier ISO, une anomalie a été détectée. Le doss
 ![image](https://github.com/user-attachments/assets/b3d8e786-381c-413a-bba1-08c2543291e3)
 
 # Hypothèse sur l’anomalie
-L’espace indiqué pourrait résulter d’une mauvaise configuration.
+L’espace indiqué pourrait résulter d’une mauvaise configuration, nous avons vérifié chaque dossier contenu dans le système pour trouver une solution au problème mais rien ne semble expliquer l'origine de la saturation de l'espace de stockage du dossier.
 Aucune autre étape (telles que l’ajout de fichiers ISO ou la création de machines virtuelles) n’a pu être effectuée en raison de cette limitation.
